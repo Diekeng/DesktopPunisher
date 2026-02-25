@@ -1,0 +1,9 @@
+{
+    "volume": 50,
+    "device_index": 2,
+    "subtitles_enabled": true,
+    "subtitle_x": 1076,
+    "subtitle_y": 324,
+    "decoding_method": "greedy_search",
+    "engine_mode": "KWS"
+}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project Specific
+model/
+config.json
+logs/
+vosk-model.zip
+app_icon.ico
+
+# PyInstaller
+build/
+dist/
+*.spec

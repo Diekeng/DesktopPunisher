@@ -1,0 +1,10 @@
+sherpa-onnx
+numpy
+sounddevice
+sounddevice>=0.4.6
+PyQt6>=6.6.0
+pygame-ce>=2.5.2
+keyboard>=0.13.5
+pyinstaller>=6.3.0
+Pillow>=10.0.0
+huggingface_hub
